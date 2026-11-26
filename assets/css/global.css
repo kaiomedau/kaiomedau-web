@@ -45,3 +45,75 @@
 .featured-brand{color:var(--accent);font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;margin-bottom:3px}
 .sponsor-teaser{grid-template-columns:1fr;gap:22px}
 @media(max-width:760px){.sponsor-teaser{grid-template-columns:1fr}}
+
+/* Home visual identity layout */
+.home-redesign{--bg:#1b2923;--surface:#303a35;--surface-raised:#37433c;--text:#f2f0e8;--muted:#aab9aa;--accent:#ed8565;--green:#a8bca9;background:var(--bg);font-family:"Outfit",sans-serif}
+.home-redesign h1,.home-redesign h2,.home-redesign h3,.home-redesign a,.home-redesign p,.home-footer{font-family:"Outfit",sans-serif}
+.home-redesign .page{width:min(calc(100% - 40px),720px)}
+.home-redesign main{padding-bottom:0}
+.brand-hero{height:clamp(230px,42vw,310px);display:flex;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
+.brand-lockup{position:relative;width:100%;min-height:190px;display:flex;align-items:center}
+.brand-ghost{position:absolute;z-index:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(7rem,23vw,13rem);font-weight:900;line-height:.75;letter-spacing:-.09em;color:rgba(244,241,233,.105);white-space:nowrap;pointer-events:none}
+.brand-lockup h1{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;margin:0;font-size:clamp(4.1rem,13vw,7rem);font-weight:900;line-height:.73;letter-spacing:-.075em}
+.brand-lockup h1 span{color:var(--text)}
+.brand-lockup h1 strong{color:var(--accent);font-weight:900}
+.home-redesign .home-section{border:0;padding:clamp(44px,8vw,76px) 0 0}
+.visual-section-heading{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:27px}
+.visual-section-heading h2{font-size:clamp(3rem,9vw,4.5rem);line-height:.98;letter-spacing:-.065em;font-weight:900;color:var(--accent);margin:0}
+.visual-section-heading p{font-size:clamp(1.2rem,4vw,1.75rem);font-weight:500;line-height:1.2;margin:4px 0 0;color:var(--text)}
+.shop-categories{display:flex;gap:16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0 0 5px;scrollbar-width:none}
+.shop-categories::-webkit-scrollbar{display:none}
+.shop-category{flex:0 0 clamp(158px,34vw,198px);height:198px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;padding:20px 14px 14px;background:#303a35;border-radius:15px;text-decoration:none;scroll-snap-align:start;transition:background .2s ease,transform .2s ease}
+.shop-category:hover{background:#3a4840;transform:translateY(-2px)}
+.shop-category img{width:100%;height:130px;object-fit:contain;mix-blend-mode:screen}
+.shop-category span{font-size:1.05rem;font-weight:500;color:var(--text)}
+.shop-category-all{justify-content:center}
+.store-icon{width:100%;height:130px;display:grid;place-items:center}
+.store-icon svg{width:75px;height:75px;fill:none;stroke:var(--text);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.social-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(9px,3vw,22px);align-items:center;padding:0 0 24px;border-bottom:1px solid var(--line)}
+.social-metric{display:flex;align-items:center;gap:clamp(8px,2vw,14px);min-width:0;text-decoration:none}
+.social-icon-box{width:clamp(40px,8vw,52px);height:clamp(40px,8vw,52px);flex:0 0 auto;border:2px solid var(--text);border-radius:13px;display:grid;place-items:center}
+.social-icon-box svg{width:25px;height:25px;fill:none;stroke:var(--text);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-icon-box svg path:first-child{fill:none}
+.social-icon-box .icon-fill{fill:var(--text);stroke:none}
+.social-icon-box .icon-cutout{fill:var(--bg);stroke:none}
+.social-metric strong{font-size:clamp(1.8rem,5.6vw,2.65rem);line-height:1;font-weight:900;letter-spacing:-.06em;white-space:nowrap}
+.partnership-actions{display:flex;gap:16px;margin-top:27px}
+.contact-button,.media-kit-button{min-height:46px;display:flex;align-items:center;justify-content:center;padding:10px 22px;border:2px solid var(--green);border-radius:13px;text-align:center;text-decoration:none;font-size:.95rem;font-weight:650;line-height:1.1}
+.contact-button{flex:1;background:var(--green);color:#1b2923}
+.media-kit-button{color:var(--green);gap:8px;white-space:nowrap}
+.contact-button:hover,.media-kit-button:hover{filter:brightness(1.08)}
+.more-links{display:flex;flex-direction:column;gap:11px}
+.more-links a{min-height:46px;display:flex;align-items:center;gap:4px;padding:10px 22px;border:2px solid var(--green);border-radius:14px;color:var(--green);font-size:.92rem;line-height:1.25;text-decoration:none}
+.more-links a span{margin-left:auto;font-size:1.1rem}
+.more-links a strong{font-weight:800}
+.more-links .more-link-highlight{margin:20px 0;border-color:var(--accent);color:var(--accent)}
+.home-redesign .more-section{padding-bottom:clamp(80px,16vw,130px)}
+.home-footer{border-top:1px solid var(--line);padding:34px 20px 56px;text-align:center;color:var(--muted)}
+.home-footer>p{font-size:1rem;font-weight:800;margin:0 0 22px}
+.footer-socials{width:min(100%,540px);margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,3vw,22px)}
+.footer-socials a{display:flex;flex-direction:column;align-items:center;gap:9px;min-width:0;color:var(--muted);font-size:.78rem;text-decoration:none}
+.footer-socials svg{width:46px;height:46px;padding:9px;border:2px solid var(--green);border-radius:13px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.footer-socials svg path:first-child{fill:none}
+.footer-socials .icon-fill{fill:var(--green);stroke:none}
+.footer-socials .icon-cutout{fill:var(--bg);stroke:none}
+.home-footer small{display:block;margin-top:40px;font-size:.72rem;opacity:.7}
+@media(max-width:420px){
+ .home-redesign .page{width:calc(100% - 40px)}
+ .brand-hero{height:230px}
+ .brand-ghost{right:-8px;font-size:7.6rem}
+ .brand-lockup h1{font-size:4.2rem}
+ .visual-section-heading h2{font-size:3rem}
+ .social-metrics{gap:8px}
+ .social-metric{gap:7px}
+ .social-icon-box{width:40px;height:44px;border-radius:11px}
+ .social-icon-box svg{width:21px;height:21px}
+ .social-metric strong{font-size:1.8rem}
+ .partnership-actions{gap:10px}
+ .contact-button,.media-kit-button{padding:10px 13px;font-size:.82rem}
+ .more-links a{padding:10px 18px;font-size:.85rem}
+ .footer-socials{gap:8px}
+ .footer-socials svg{width:42px;height:42px;padding:8px}
+ .footer-socials a{font-size:.7rem}
+}
+@media(prefers-reduced-motion:reduce){.shop-category{transition:none}}
