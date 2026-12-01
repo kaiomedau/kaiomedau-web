@@ -213,8 +213,9 @@
         text-align: center;
       }
       .engagement-row {
-        display: inline-flex;
+        display: flex;
         justify-content: center;
+        align-items: flex-start;
         gap: 16px;
       }
 
@@ -223,8 +224,18 @@
       }
       .eng-val {
         font-weight: bold;
-        font-size: 1.2rem;
+        font-size: 2.8rem;
+        line-height: 1;
         color: var(--accent-orange);
+      }
+
+      .eng-val.eng-neutral {
+        color: var(--text-main);
+      }
+
+      .engagement-wrap .stat-label {
+        display: block;
+        margin-top: 14px;
       }
       .eng-label {
         font-size: 0.7rem;
@@ -698,11 +709,11 @@
         <div class="engagement-wrap">
           <div class="engagement-row">
             <div class="eng-item">
-              <div class="eng-val super">10.8%</div>
+              <div class="eng-val">10.8%</div>
               <div class="eng-label">Instagram</div>
             </div>
             <div class="eng-item">
-              <div class="eng-val super eng-neutral">7.8%</div>
+              <div class="eng-val eng-neutral">7.8%</div>
               <div class="eng-label">TikTok</div>
             </div>
             <div class="eng-item">
